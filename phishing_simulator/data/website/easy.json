@@ -1,0 +1,89 @@
+[
+  {
+    "id": "w-e1",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "website",
+    "brand": "PayPal",
+    "pageTitle": "PayPal - Sign in to your account",
+    "https": false,
+    "url": "http://[[paypal-secure-login.com]]/signin",
+    "phishing": true,
+    "flags": [
+      "The connection isn't secure — there's no padlock icon, meaning any data typed here isn't even encrypted in transit.",
+      "Domain is paypal-secure-login.com, not paypal.com.",
+      "Real PayPal login pages are always served over https with a valid padlock.",
+      "Never enter credentials on a page you reached via an email or text link — type paypal.com directly instead."
+    ]
+  },
+  {
+    "id": "w-e2",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "website",
+    "brand": "Apple",
+    "pageTitle": "Apple ID - Account Locked",
+    "https": false,
+    "url": "http://[[appleid-unlock-support.net]]/verify",
+    "phishing": true,
+    "flags": [
+      "No padlock icon — the page isn't even using a secure connection.",
+      "Domain is appleid-unlock-support.net, not apple.com or appleid.apple.com.",
+      "Real Apple ID account pages are always on an apple.com domain.",
+      "'Support' or 'unlock' themed lookalike domains are extremely common in Apple ID phishing."
+    ]
+  },
+  {
+    "id": "w-e3",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "website",
+    "brand": "IME Pay",
+    "pageTitle": "IME Pay - Secure Sign In",
+    "https": true,
+    "url": "https://[[www.imepay.com]]/login",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Domain is www.imepay.com — the company's real, verified domain.",
+      "Secure connection with a valid padlock icon.",
+      "No unusual subdomains or extra words tacked onto the real domain.",
+      "This is exactly what you'd see if you typed imepay.com into your browser yourself."
+    ]
+  },
+  {
+    "id": "w-e4",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "website",
+    "brand": "Facebook",
+    "pageTitle": "Facebook - Log In",
+    "https": false,
+    "url": "http://www.[[faceb00k-login.com]]/",
+    "phishing": true,
+    "flags": [
+      "Domain uses two zeros instead of the letter 'o' — 'faceb00k-login.com'.",
+      "No padlock icon; the connection isn't secure.",
+      "Real Facebook is always at facebook.com, never a hyphenated 'login' subdomain of a lookalike.",
+      "Character substitution (0 for o, 1 for l) is one of the most common lookalike-domain tricks — always look closely."
+    ]
+  },
+  {
+    "id": "w-e5",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "website",
+    "brand": "Google",
+    "pageTitle": "Sign in - Google Accounts",
+    "https": true,
+    "url": "https://[[accounts.google.com]]/signin",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Domain is accounts.google.com — Google's real, verified sign-in domain.",
+      "Secure connection with a valid padlock icon.",
+      "No extra words, hyphens, or unusual subdomains attached.",
+      "This matches exactly what you'd see going to Google's sign-in page directly."
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "w-h1",
+    "difficulty": "hard",
+    "points": 25,
+    "channel": "website",
+    "brand": "Google",
+    "pageTitle": "Sign in - Google Accounts",
+    "https": true,
+    "url": "https://accounts.[[gooogle.com]]/o/oauth2/signin",
+    "phishing": true,
+    "flags": [
+      "Domain is 'gooogle.com' with three o's — a single extra character, easy to miss even when reading carefully.",
+      "The page is otherwise a near-perfect visual copy of Google's real sign-in flow, including the OAuth-style URL path.",
+      "Padlock and https are present, offering a false sense of security.",
+      "For accounts this sensitive, typing the URL yourself or using a saved bookmark is safer than trusting any link."
+    ]
+  },
+  {
+    "id": "w-h2",
+    "difficulty": "hard",
+    "points": 25,
+    "channel": "website",
+    "brand": "PayPal",
+    "pageTitle": "Log in to your PayPal account",
+    "https": true,
+    "url": "https://[[www.paypal.com]]/signin",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Domain is www.paypal.com — PayPal's real, verified domain, with nothing appended before or after it.",
+      "Secure connection with a valid padlock icon.",
+      "URL structure ('/signin') matches PayPal's actual sign-in page.",
+      "At the hard tier, spotting genuinely clean sites matters just as much as spotting fakes — not everything urgent-looking is a scam."
+    ]
+  },
+  {
+    "id": "w-h3",
+    "difficulty": "hard",
+    "points": 25,
+    "channel": "website",
+    "brand": "Microsoft 365",
+    "pageTitle": "Sign in to your account",
+    "https": true,
+    "url": "https://login.microsoftonline.com.[[secure-sso-portal.net]]/",
+    "phishing": true,
+    "flags": [
+      "The real domain is secure-sso-portal.net — 'login.microsoftonline.com' is placed in front purely as a subdomain to deceive.",
+      "This is a common technique in corporate credential-harvesting campaigns because the visible prefix matches the real Microsoft login domain exactly.",
+      "Reading right to left from the final dot is the reliable way to find the true domain, regardless of how long or official-looking the rest of the URL is.",
+      "Corporate single sign-on portals are high-value targets since one stolen login can expose an entire organization's systems."
+    ]
+  },
+  {
+    "id": "w-h4",
+    "difficulty": "hard",
+    "points": 25,
+    "channel": "website",
+    "brand": "Canvas",
+    "pageTitle": "London Metropolitian University - Canvas Login",
+    "https": true,
+    "url": "https://[[lmu.instructure.com]]/login",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "instructure.com is the real domain behind Canvas, the learning management system many universities use — this is a legitimate, expected pattern, not a lookalike trick.",
+      "Secure connection with a valid padlock icon.",
+      "The university-specific subdomain (london metropolitian university) is consistent with how institutions are actually provisioned on Canvas.",
+      "This is a good example of a subdomain that looks unusual but is genuinely correct — context matters, not just pattern-matching."
+    ]
+  },
+  {
+    "id": "w-h5",
+    "difficulty": "hard",
+    "points": 25,
+    "channel": "website",
+    "brand": "IME Pay",
+    "pageTitle": "IME Pay - Account Alert",
+    "https": true,
+    "url": "https://imepay.com-[[account-alert.net]]/secure",
+    "phishing": true,
+    "flags": [
+      "The hyphen after 'imepay.com' is the tell — the real domain is account-alert.net; 'imepay.com-' is just text in the subdomain, not the actual imepay.com site.",
+      "This trick relies on the eye stopping at 'imepay.com' and not registering the hyphen and everything after it as part of the actual domain.",
+      "Padlock and https are present, which only confirms encryption, not who actually owns the site.",
+      "The real IME Pay domain is exactly imepay.com — nothing should come immediately after it before the first single slash."
+    ]
+  }
+]

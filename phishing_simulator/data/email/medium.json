@@ -1,0 +1,263 @@
+[
+  {
+    "id": "m1",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Instagram Support",
+    "addr": "support@instagrarn.com",
+    "subject": "Copyright complaint received on your account",
+    "body": "Hello,\n\nWe received a copyright complaint regarding content posted on your account. Per our policy, accounts with unresolved complaints may be [[restricted from posting]].\n\nTo review the complaint and submit an appeal, please [[log in through this secure form]] within 3 business days.\n\nInstagram Support",
+    "phishing": true,
+    "flags": [
+      "Look closely at the domain — 'instagrarn.com' uses 'rn' to imitate the letter 'm'.",
+      "Real copyright notices usually reference specific content — this one is vague.",
+      "Redirects to an external 'secure form' instead of the Instagram app or website.",
+      "Genuine appeals happen inside the app itself, not through an emailed link."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m2",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Google Storage",
+    "addr": "[[no-reply@acccounts-google-mail.com]]",
+    "subject": "Your Google storage is 99% full",
+    "body": "Hi,\n\nYour Google Account storage is 99% full. Once it reaches 100%, you won't be able to send or receive emails, and backups may stop working.\n\n[[Upgrade Storage]] or [[Free Up Space]] to keep your account running smoothly.\n\nThis message was sent because your storage usage is nearing its limit.\n\nThe Google Team",
+    "phishing": true,
+    "flags": [
+      "Domain is acccounts-google-mail.com — real Google alerts come from google.com.",
+      "Storage warnings normally appear inside Gmail itself or on myaccount.google.com, not just via an email link.",
+      "No specific numbers (GB used, plan tier) — real storage alerts include your actual usage.",
+      "Two competing buttons is a pattern designed to maximize clicks either way."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m3",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "LinkedIn Talent",
+    "addr": "talent@linkedln-careers.com",
+    "subject": "You've been selected for an exclusive remote role — $85/hr",
+    "body": "Hi,\n\nBased on your profile, you've been pre-selected for an exclusive remote position paying $85/hr. To proceed, complete the enclosed form with your full name, date of birth, and a copy of your ID for verification.\n\n[[Start Application]]\n\nSpots are limited — respond within 48 hours to secure your interview.\n\nLinkedIn Talent Solutions",
+    "phishing": true,
+    "flags": [
+      "Domain 'linkedln-careers.com' swaps an 'i' for an 'l' — easy to miss at a glance.",
+      "Unusually high, vague pay with no job description or company name is a classic recruitment-scam lure.",
+      "Legitimate employers don't ask for your ID and date of birth before an interview even happens.",
+      "Artificial scarcity ('spots are limited') plus a short deadline to pressure a quick response."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m4",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "X Support",
+    "addr": "support@x-policy-review.com",
+    "subject": "Your account has been flagged for review",
+    "body": "Hello,\n\nYour account has been flagged during a routine policy review. Some features may be limited until this is resolved.\n\nTo avoid further restriction, please confirm your identity through the link below within 5 days.\n\n[[Confirm Identity]]\n\nX Trust & Safety",
+    "phishing": true,
+    "flags": [
+      "Domain is x-policy-review.com, a separate site unaffiliated with x.com.",
+      "'Flagged during a routine review' is vague — real enforcement emails cite a specific post or rule violated.",
+      "Trust & Safety notices are generally viewable inside the app itself, not resolved via an external link.",
+      "Soft but persistent urgency ('avoid further restriction') without a hard threat, which reads as more credible — a more sophisticated pressure tactic."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m5",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Venmo",
+    "addr": "payments@venmo-transfer-notice.com",
+    "subject": "You've received $250.00 — claim your funds",
+    "body": "Hi,\n\nYou have a pending payment of $250.00 waiting to be claimed. To transfer these funds to your bank account, please confirm your account details.\n\n[[Claim Funds]]\n\nUnclaimed payments are returned to the sender after 7 days.\n\nVenmo",
+    "phishing": true,
+    "flags": [
+      "Domain is venmo-transfer-notice.com, not venmo.com.",
+      "Real Venmo payments appear directly in the app balance — there's no separate 'claim' step requiring account confirmation.",
+      "Asking you to 're-confirm account details' to receive money you supposedly already have is backwards from how payments actually work.",
+      "A believable, moderate dollar amount (not an absurd prize) makes this more convincing than obvious scams."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m6",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Security Team",
+    "addr": "alerts@yourbank-loginwatch.com",
+    "subject": "New sign-in to your account from an unrecognized device",
+    "body": "Hi,\n\nWe noticed a sign-in to your online banking from a new device. If this was you, no action is needed.\n\nIf you don't recognize this activity, please secure your account immediately.\n\n[[Secure My Account]]\n\nAccount Security Team",
+    "phishing": true,
+    "flags": [
+      "Domain is yourbank-loginwatch.com, an unaffiliated third-party domain, not your bank's actual site.",
+      "The 'if this was you, no action needed' framing feels reassuring, which is exactly what makes it more convincing than blunter scams.",
+      "No device type, location, or timestamp given — real login alerts include these specifics.",
+      "The safest move for any login alert is to open your bank's app directly rather than clicking a link in the email."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m7",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Microsoft 365",
+    "addr": "onedrive-notify@office365-share-doc.com",
+    "subject": "A document has been shared with you: \"Q3 Budget Review.xlsx\"",
+    "body": "Hi,\n\nYour colleague has shared a document with you via OneDrive.\n\nDocument: Q3 Budget Review.xlsx\n\n[[View Document]]\n\nThis link will expire in 7 days.\n\nMicrosoft 365",
+    "phishing": true,
+    "flags": [
+      "Domain is office365-share-doc.com — real Microsoft share links come from microsoft.com or sharepoint.com domains.",
+      "No colleague's name is mentioned, just 'your colleague' — genuine share notifications always name the sender.",
+      "A plausible, work-relevant filename makes this more convincing than a generic lure.",
+      "The 'View Document' link almost certainly leads to a fake Microsoft login page designed to steal your credentials."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m8",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "People Operations",
+    "addr": "people-ops@yourcompany.com",
+    "subject": "Reminder: expense reports due by end of month",
+    "body": "Hi all,\n\nJust a reminder that all outstanding expense reports for this quarter are due by the end of the month. Submit them as usual through the internal expenses portal — no new login or link needed.\n\nReach out to People Ops if you have any questions.\n\nThanks,\nPeople Operations",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Domain matches the real company domain exactly.",
+      "Explicitly says no new login or link is needed, and doesn't redirect you anywhere.",
+      "No urgency, threats, or requests for sensitive information.",
+      "Routine, low-stakes reminder consistent with normal internal comms."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m9",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Office of the Registrar",
+    "addr": "registrar@stateuniversity.edu",
+    "subject": "Course registration opens next Monday",
+    "body": "Hello,\n\nRegistration for Spring semester courses opens next Monday at 8am. Log in to the student portal as usual (studentportal.stateuniversity.edu) to select your courses.\n\nAdvising office hours are posted on the department website if you need help planning your schedule.\n\nOffice of the Registrar",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain matches the university's real .edu domain.",
+      "References the existing, known student portal by its real address rather than an embedded link.",
+      "No request for passwords, payment, or personal information.",
+      "Consistent with a routine, expected seasonal announcement."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m10",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Priya Nair",
+    "addr": "priya.nair@yourcompany.com",
+    "subject": "Can we move the deadline up to Thursday?",
+    "body": "Hi,\n\nClient asked if we can move the deliverable up to Thursday instead of Friday. I know it's tight — let me know if that's workable or if we need to push back.\n\nHappy to jump on a call if easier.\n\nPriya",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender is a known colleague at the correct company domain.",
+      "The urgency is mild, specific, and tied to a believable business reason — not a manufactured threat.",
+      "No links, attachments, or requests for credentials or payment.",
+      "Offers a normal alternative (a call) rather than pushing you toward a single forced action."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m11",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Talent Acquisition",
+    "addr": "careers@globalhire-recruiting.net",
+    "subject": "Interview invitation — Senior Analyst position",
+    "body": "Hi,\n\nThank you for your interest in the Senior Analyst role. Before we schedule your interview, please complete our onboarding pre-check by providing your Social Security number and a voided check for direct deposit setup.\n\n[[Complete Pre-Check]]\n\nWe look forward to speaking with you.\n\nTalent Acquisition Team",
+    "phishing": true,
+    "flags": [
+      "Requesting an SSN and banking details before an interview has even happened is not standard hiring practice anywhere.",
+      "Domain is a generic recruiting site, not tied to a specific, verifiable employer.",
+      "No employer name is mentioned at all — just 'the Senior Analyst role', which should raise questions.",
+      "Legitimate direct-deposit setup always happens after a signed offer, through verified HR systems, not an email link."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m12",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Spotify",
+    "addr": "no-reply@spotify.com",
+    "subject": "Your password was changed",
+    "body": "Hi,\n\nThis confirms that the password for your Spotify account was changed on August 14, 2026.\n\nIf you made this change, no action is needed. If you didn't, reset your password immediately by going to spotify.com and selecting 'Forgot password'.\n\nSpotify",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain is spotify.com — the real domain, not a lookalike.",
+      "Directs you to go to spotify.com directly rather than clicking an embedded link.",
+      "Purely informational confirmation of an action, with a clear, low-pressure next step if something's wrong.",
+      "No request for passwords, payment, or personal details within the email itself."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m13",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "UPS",
+    "addr": "mcinfo@ups.com",
+    "subject": "Your package is out for delivery",
+    "body": "Hello,\n\nYour package (tracking #1Z999AA10123456784) is out for delivery today and should arrive by end of day.\n\nNo action is needed. You can check status anytime at ups.com using your tracking number.\n\nUPS",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain is ups.com, the real UPS domain.",
+      "Includes a specific, real-format tracking number rather than a vague reference.",
+      "States plainly that no action is needed, and points to the official site rather than an embedded 'track now' link.",
+      "No urgency, fees, or requests for personal or payment information."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m14",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Financial Aid Office",
+    "addr": "finaid@stateuniversity.edu",
+    "subject": "Reminder: FAFSA renewal deadline is April 1st",
+    "body": "Hello,\n\nThis is a reminder that your FAFSA renewal for next academic year is due by April 1st. Please complete it through the official studentaid.gov website as you did last year.\n\nContact our office directly if you have questions about your aid package.\n\nFinancial Aid Office",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain matches the university's real .edu domain.",
+      "Points to the actual, well-known official government site (studentaid.gov) rather than an unfamiliar link.",
+      "No request for banking information or login credentials within the email itself.",
+      "Consistent with a routine, expected annual reminder."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "m15",
+    "difficulty": "medium",
+    "points": 15,
+    "from": "Payroll Services",
+    "addr": "payroll@yourcompany-hr-portal.com",
+    "subject": "Action needed: update your direct deposit information",
+    "body": "Hi,\n\nAs part of our new payroll system rollout, all employees must re-confirm their direct deposit information to avoid a delay in next month's paycheck.\n\n[[Update My Direct Deposit]]\n\nPlease complete this by Friday to ensure uninterrupted payments.\n\nPayroll Services",
+    "phishing": true,
+    "flags": [
+      "Domain is yourcompany-hr-portal.com — an external domain, not the real company's own domain.",
+      "Payroll and banking changes are a top target for scammers because the payoff (redirected paychecks) is high.",
+      "Genuine payroll system changes are typically announced by HR in advance, with instructions to log into the known internal system directly, not via an emailed link.",
+      "A believable business reason ('new payroll system') paired with a soft deadline makes this more convincing than a blunt threat."
+    ],
+    "channel": "email"
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "s-m1",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "sms",
+    "contactName": "Nabil Alert",
+    "phoneNumber": "+977 980-1234567",
+    "time": "3:21 PM",
+    "body": "Nabil Alert: A [[NPR 5,200.00]] charge was attempted at Bhatbhateni. Not you? Verify immediately: [[nabil-secure-alerts.com/id832]]",
+    "phishing": true,
+    "flags": [
+      "Domain is nabil-secure-alerts.com, not nabilbank.com — banks don't send alert links from separate domains.",
+      "A specific, believable amount and merchant name (Bhatbhateni) make this feel more credible than a vague scam.",
+      "Real fraud alerts direct you to the bank's mobile app or official customer care, never an embedded link in a text.",
+      "The professional tone and correct-looking bank name make this notably more convincing than the easy-tier version."
+    ]
+  },
+  {
+    "id": "s-m2",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "sms",
+    "contactName": "NIC Asia",
+    "phoneNumber": "34001",
+    "time": "8:44 AM",
+    "body": "NIC Asia: Your account ending in 4821 was charged NPR 450.00 at Salt Trading. Reply STOP to opt out of alerts.",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sent from a short code (34001), the format real banks use for automated alerts — not a regular 10-digit mobile number.",
+      "No link anywhere in the message — purely informational.",
+      "References specific, real account details (last 4 digits) consistent with a genuine alert.",
+      "Standard 'Reply STOP to opt out' language matches real carrier-compliant alert systems."
+    ]
+  },
+  {
+    "id": "s-m3",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "sms",
+    "contactName": "Daraz",
+    "phoneNumber": "+977 984-1122334",
+    "time": "1:15 PM",
+    "body": "Your Daraz order #4482 could not be delivered. Reschedule here: [[daraz-redelivery.co/track]]",
+    "phishing": true,
+    "flags": [
+      "Domain 'daraz-redelivery.co' imitates Daraz but isn't daraz.com.np.",
+      "A believable order number makes this feel more specific and trustworthy than a vague message.",
+      "Real Daraz delivery issues are tracked inside the Daraz app or at daraz.com.np directly.",
+      "The .co ending (not .com.np or .com) is a subtle detail easy to miss when reading quickly."
+    ]
+  },
+  {
+    "id": "s-m4",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "sms",
+    "contactName": "IRD Tax Dept",
+    "phoneNumber": "+977 985-1098765",
+    "time": "12:02 PM",
+    "body": "IRD: We identified an error in your tax return. A refund of NPR 8,430 is pending release. Confirm details: [[ird-refund-gov.com]]",
+    "phishing": true,
+    "flags": [
+      "The real Inland Revenue Department (IRD) uses ird.gov.np — ird-refund-gov.com is an unaffiliated lookalike.",
+      "The IRD does not initiate contact about refunds or errors via direct text messages with links.",
+      "A specific rupee amount makes the message feel more legitimate, but that detail alone proves nothing.",
+      "Any message asking you to 'confirm details' for a surprise refund is designed to harvest personal or banking information."
+    ]
+  },
+  {
+    "id": "s-m5",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "sms",
+    "contactName": "Ncell",
+    "phoneNumber": "17100",
+    "time": "9:00 AM",
+    "body": "Your bill of NPR 874.00 is due Aug 20. Pay in the Ncell App or via eSewa. Reply STOP to unsubscribe.",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sent from an official short code, the standard format for real carrier billing texts.",
+      "Points you to the official app or verified payment gateways directly rather than an embedded suspicious link.",
+      "No urgency tactics or threats — just a routine billing reminder.",
+      "Standard opt-out language consistent with legitimate, compliant alert systems."
+    ]
+  }
+]

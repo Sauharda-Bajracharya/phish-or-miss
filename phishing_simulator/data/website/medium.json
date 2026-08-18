@@ -1,0 +1,89 @@
+[
+  {
+    "id": "w-m1",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "website",
+    "brand": "PayPal",
+    "pageTitle": "PayPal - Confirm Your Identity",
+    "https": true,
+    "url": "https://paypal.com.[[secure-verification.info]]/login",
+    "phishing": true,
+    "flags": [
+      "There IS a padlock and https here — but that only means the connection is encrypted, not that the site is legitimate.",
+      "The real domain is secure-verification.info; 'paypal.com' is just a subdomain trick placed in front of it to look convincing.",
+      "Read domains right to left from the last dot: the actual site is .info, owned by 'secure-verification', not PayPal.",
+      "This is a step up from easy-tier scams: attackers now use https by default, so the padlock alone can't be your only check."
+    ]
+  },
+  {
+    "id": "w-m2",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "website",
+    "brand": "Amazon",
+    "pageTitle": "Amazon Sign-In",
+    "https": true,
+    "url": "https://[[www.amazon.com]]/ap/signin",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Domain is www.amazon.com — Amazon's real domain.",
+      "Secure connection with a valid padlock icon.",
+      "The '/ap/signin' path is Amazon's actual sign-in URL structure.",
+      "No suspicious subdomains or extra words appended to the real domain."
+    ]
+  },
+  {
+    "id": "w-m3",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "website",
+    "brand": "iCloud",
+    "pageTitle": "iCloud - Verify Your Apple ID",
+    "https": true,
+    "url": "https://[[secure-icloud-support.com]]/appleid",
+    "phishing": true,
+    "flags": [
+      "Domain is secure-icloud-support.com — despite containing 'icloud', it's not an apple.com domain.",
+      "Having https and a padlock doesn't confirm identity, just that the connection is encrypted.",
+      "Real iCloud pages are always on icloud.com or apple.com.",
+      "'Support' and 'secure' are common trust-signaling words scammers add to lookalike domains."
+    ]
+  },
+  {
+    "id": "w-m4",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "website",
+    "brand": "IRD",
+    "pageTitle": "IRD - Make a Payment",
+    "https": true,
+    "url": "https://[[www.ird.gov.np]]/payments",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Domain is ird.gov.np — a real .gov domain, which is a strong legitimacy signal for government sites.",
+      "Secure connection with a valid padlock icon.",
+      "No unusual subdomains or lookalike patterns.",
+      "This is what you'd see going to the real IRD payments page directly."
+    ]
+  },
+  {
+    "id": "w-m5",
+    "difficulty": "medium",
+    "points": 15,
+    "channel": "website",
+    "brand": "NIC Asia",
+    "pageTitle": "Verify Your Account - NIC Asia",
+    "https": true,
+    "url": "https://nicasia.[[verify-account-now.com]]/login",
+    "phishing": true,
+    "flags": [
+      "The real domain is verify-account-now.com — 'nicasia' is just a subdomain placed in front to look convincing.",
+      "Despite the padlock and https, the actual owner of this site has nothing to do with NIC Asia.",
+      "The real NIC Asia domain is simply nicasia.com, with nothing appended before or after it.",
+      "This subdomain trick is increasingly common because most people stop checking once they see 'https' and a lock icon."
+    ]
+  }
+]

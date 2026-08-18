@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/img/phish_logo.svg" type="image/svg+xml" />
+
+    <title>Phish or Miss</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/index.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/game.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+      defer
+    ></script>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="brand-mark">
+          <img src="/img/phish_logo.svg" alt="Phish or Miss" />
+        </a>
+
+        <span class="nav-label"> PHISHING SIMULATOR </span>
+      </div>
+
+      <div class="logo">
+        <a href="index.html"> PHISH OR MISS </a>
+      </div>
+
+      <div class="nav-right">
+        <a href="tutorial.html" target="_blank"> HOW IT WORKS </a>
+
+        <a href="game.html" class="nav-play"> PLAY → </a>
+      </div>
+    </nav>
+
+    <!-- Game -->
+
+    <div class="app">
+      <div class="topbar">
+        <div class="brand">
+          <div class="brand-mark">▲</div>
+          <div class="brand-text">
+            <div class="eyebrow">Analyst Console</div>
+            <h1>Inbox Triage</h1>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="num" id="statCorrect">0/0</div>
+            <div class="lbl">Correct</div>
+          </div>
+          <div class="stat score">
+            <div class="num" id="statScore">0</div>
+            <div class="lbl">Points</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-track" id="progressTrack"></div>
+      <div class="level-caption" id="levelCaption"></div>
+
+      <div id="mainArea"></div>
+    </div>
+
+    <!-- Footer -->
+
+    <footer class="footer-main">
+      <span class="credits-main">
+        Made by
+
+        <a
+          href="https://sauhardabajra.netlify.app"
+          target="_blank"
+          id="sauharda"
+        >
+          Sauharda Bajracharya
+        </a>
+
+        & Team
+      </span>
+
+      <div class="footer-socials">
+        <div class="footer-logo">
+          <img src="/img/phish_logo.svg" alt="Logo" id="logo" />
+        </div>
+
+        <a
+          href="https://www.instagram.com/sauharda.bajracharya/"
+          target="_blank"
+        >
+          <span id="instagram">
+            <img
+              src="https://assets-global.website-files.com/605d01759b2d0182669e8304/60a428ed88bdb53d8bdf7d5b_ins%20icon.svg"
+              alt="Instagram"
+              class="instagram"
+            />
+
+            Instagram
+          </span>
+        </a>
+      </div>
+
+      <span class="mail">
+        Contact:
+
+        <a href="mailto:phishormiss@gmail.com" target="_blank" id="gmail">
+          phishormiss@gmail.com
+        </a>
+      </span>
+
+      <span class="copyright"> &copy; 2026 Phish or Miss </span>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script>
+      /* Lenis */
+      const lenis = new Lenis({
+        duration: 1.2,
+        smoothWheel: true,
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+
+      /* GSAP */
+      gsap.from(".navbar", {
+        y: -40,
+        opacity: 0,
+        duration: 1,
+        ease: "power3.out",
+      });
+
+      gsap.from(".hero-copy > *", {
+        y: 35,
+        opacity: 0,
+        duration: 0.9,
+        stagger: 0.12,
+        delay: 0.2,
+        ease: "power3.out",
+      });
+    </script>
+
+    <script src="/js/index.js"></script>
+  </body>
+</html>

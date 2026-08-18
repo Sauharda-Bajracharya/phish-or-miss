@@ -1,0 +1,262 @@
+[
+  {
+    "id": "h1",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Ramesh Adhikari, CFO",
+    "addr": "ramesh.adhikari.cfo@outlook.com",
+    "subject": "Quick favor — are you at your desk?",
+    "body": "Hi,\n\nAre you at your desk? I'm stuck in back-to-back meetings and need something handled quietly before end of day. Can you purchase four NPR 25,000 Daraz gift vouchers for a client appreciation gift and send me the codes? I'll explain the accounting when I'm free.\n\nPlease don't mention this in the team chat — I want it to be a surprise.\n\nThanks,\nRamesh",
+    "phishing": true,
+    "flags": [
+      "A free personal email address (outlook.com) claiming to be a CFO — executives use official corporate accounts.",
+      "Unusual request (gift cards/vouchers) paired with time pressure ('before end of day') to prevent verification.",
+      "Explicitly asks you to keep it secret and skip the team chat — legitimate requests don't need secrecy.",
+      "Classic business email compromise pattern: authority + urgency + isolation from normal channels."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h2",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Financial Aid Office",
+    "addr": "aid@tu-portal.com",
+    "subject": "Your scholarship disbursement requires verification",
+    "body": "Dear Student,\n\nYour semester scholarship disbursement of NPR 45,000.00 is ready for processing. To prevent delays, please verify your bank account details through the student portal link below within 48 hours.\n\n[[Verify Banking Details]]\n\nDelays may result in your disbursement being returned to the university administration.\n\nOffice of Financial Aid",
+    "phishing": true,
+    "flags": [
+      "Real university domains end in .edu.np (like tu.edu.np) — this one uses a separate lookalike site, tu-portal.com.",
+      "A specific rupee amount makes it feel personalized, but that detail alone doesn't prove authenticity.",
+      "Asks for banking details via an emailed link — real financial aid offices require logging into the official student portal directly.",
+      "Vague but scary consequence (funds 'returned to administration') used to rush you."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h3",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Nabil Fraud Prevention",
+    "addr": "alerts@nabilbank.com",
+    "subject": "We blocked a transaction that looked unusual",
+    "body": "We noticed a NPR 12,400.00 charge at an electronics outlet in Pokhara that looked unusual, so we blocked it as a precaution.\n\nNo action is needed if you don't recognize this charge — it's already been stopped. If this was you, you can approve it anytime in the Nabil SmartBank app or by calling customer care.\n\nWe will never ask you to confirm your PIN, OTP, or full card number by email.\n\nNabil Fraud Prevention",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain is the bank's real domain (nabilbank.com) — no lookalike tricks.",
+      "No link asking you to 'verify' anything — points you to the official app or customer care number instead.",
+      "Explicitly states they'll never ask for sensitive info like OTPs or PINs by email, a strong legitimacy signal.",
+      "The transaction was already blocked, so there's no urgent action required — removing the pressure phishing relies on."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h4",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Sunita Shrestha, CEO",
+    "addr": "sunita.shrestha@yourcompany-inc.com.np",
+    "subject": "Confidential — need this handled today",
+    "body": "Hi,\n\nI'm finalizing an acquisition and need to send a time-sensitive bank transfer to our legal counsel today. I'm traveling and can't access the usual approval system. Can you initiate a transfer of NPR 4,850,000 to the account I'll send separately? This needs to stay strictly between us until the announcement.\n\nCall me only if absolutely necessary — I'm mostly in meetings.\n\nSunita",
+    "phishing": true,
+    "flags": [
+      "Domain is yourcompany-inc.com.np — one hyphen off from the real company domain, easy to miss at a glance.",
+      "Explicitly bypasses the normal approval process by citing 'can't access the usual system' — a common excuse in wire fraud.",
+      "Confidentiality demand ('strictly between us') plus discouraging a phone call are designed to prevent verification.",
+      "Large, specific rupee amount and a plausible business reason (acquisition) make this more convincing than a vague request."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h5",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "IT Service Desk",
+    "addr": "itsupport@yourcompany.it-servicedesk.com",
+    "subject": "Multi-factor authentication reset required",
+    "body": "Hello,\n\nAs part of a routine security update, all employees must re-register their multi-factor authentication device by end of week. Failure to do so may result in loss of access to email and internal systems.\n\n[[Re-register My MFA Device]]\n\nIT Service Desk",
+    "phishing": true,
+    "flags": [
+      "The domain is a subdomain trick — 'yourcompany.it-servicedesk.com' is actually owned by it-servicedesk.com, not your company.",
+      "MFA re-registration requests are a high-value target because they can let an attacker bypass your existing protections entirely.",
+      "Genuine IT security rollouts are almost always announced in advance through normal internal channels (all-hands email, Viber/Slack), not as a standalone, unexpected link.",
+      "A believable business reason ('routine security update') with a soft deadline is more convincing than an urgent threat."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h6",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Office of the Dean",
+    "addr": "dean.office@ku.edu.np.verify-status.com",
+    "subject": "You have been awarded a NPR 50,000 merit scholarship",
+    "body": "Dear Student,\n\nCongratulations — based on your academic performance, you've been awarded a NPR 50,000 merit scholarship for the upcoming semester.\n\nTo process your disbursement, please confirm your citizenship details and banking information through the secure form below within 5 business days.\n\n[[Confirm My Details]]\n\nOffice of the Dean",
+    "phishing": true,
+    "flags": [
+      "The domain looks like it includes ku.edu.np, but the real domain is actually 'verify-status.com' — everything before the final '.com' is just a subdomain designed to look legitimate.",
+      "Real scholarship disbursements go through the administration office and the student's existing account, not a new emailed form.",
+      "Asking for sensitive identity numbers by email link is a red flag regardless of how official the message looks.",
+      "A genuinely positive, exciting message (winning a scholarship) lowers people's guard — a deliberate tactic."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h7",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Global IME Bank",
+    "addr": "security@globalimebank.com",
+    "subject": "We're rolling out a new sign-in method",
+    "body": "Hi,\n\nStarting next month, we're adding biometric sign-in support so you can log in seamlessly. This is optional — your current password login will keep working exactly as it does now.\n\nIf you'd like to set up biometrics early, you can do so anytime inside the Global Smart Plus app under Security Settings. No action is required.\n\nGlobal IME Bank",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain is globalimebank.com, the bank's real domain.",
+      "Explicitly states the change is optional and that nothing about your current access will break.",
+      "Directs any action to the official mobile app rather than an emailed link.",
+      "No urgency, no threats, and no request for sensitive information — purely informational."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h8",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Aayush Karki",
+    "addr": "aayush.karki@yourcompany.com.np",
+    "subject": "Can you pay this invoice today?",
+    "body": "Hey,\n\nSorry for the short notice — can you pay this vendor invoice today? They've been chasing us and I don't want us to lose the contract. New payment details are attached since they switched banks recently.\n\nLet me know once it's sent.\n\nAayush",
+    "phishing": true,
+    "flags": [
+      "The email address itself is genuine — this is likely a compromised or spoofed account of a real colleague, which makes it much harder to catch than an obvious lookalike domain.",
+      "'They switched banks recently' is a common cover story for redirecting a payment to an attacker-controlled account.",
+      "Urgency ('pay today', 'losing the contract') is used to prevent you from calling to confirm.",
+      "Any request to change payment/banking details should be verified by phone through a known number, never based on the email alone — even from a real colleague's address."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h9",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "HR Talent Team",
+    "addr": "hr@yourcompany.com.np",
+    "subject": "Offer confirmation — welcome to the team!",
+    "body": "Hi,\n\nThis confirms your offer for the Marketing Coordinator role, as discussed on your call with the hiring manager yesterday. Your formal offer letter and next steps will follow separately from our HR system (no login needed from this email).\n\nCongratulations again — we're excited to have you on board.\n\nHR Talent Team",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain matches the company's real domain (.com.np).",
+      "References a specific, verifiable prior event (a call with the hiring manager) rather than being unprompted.",
+      "Explicitly notes that no login or action is needed from this particular email.",
+      "No requests for personal information, payment, or credentials anywhere in the message."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h10",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Prof. Bikash Sharma",
+    "addr": "b.sharma@ku.edu.np.gradesubmit.net",
+    "subject": "Re: Your extension request for the final paper",
+    "body": "Hi,\n\nFollowing up on your extension request — I can grant a short extension, but I'll need you to log into the shared grading portal to submit your updated timeline and confirm your student ID.\n\n[[Access Grading Portal]]\n\nPlease do this by tomorrow so I can update my records.\n\nProf. Sharma",
+    "phishing": true,
+    "flags": [
+      "The domain looks like it ends in .edu.np, but the actual domain is 'gradesubmit.net' — the .edu.np portion is just a subdomain designed to look authentic.",
+      "References an 'extension request' you may not have actually made — a spear-phishing tactic that relies on some students having genuinely requested one.",
+      "Asks you to confirm your student ID through an external 'grading portal' rather than the university's real system.",
+      "A soft, specific deadline ('by tomorrow') feels routine rather than alarming, which is what makes it more convincing."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h11",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Social Security Fund",
+    "addr": "benefits@ssf-gov-services.com",
+    "subject": "Your benefits are suspended pending identity verification",
+    "body": "Dear Beneficiary,\n\nDue to a discrepancy in our records, your SSF contributions and benefits have been suspended pending identity verification. To reinstate your benefits, please confirm your Citizenship details and Date of Birth using the secure form below within 72 hours.\n\n[[Verify My Identity]]\n\nSocial Security Fund (SSF)",
+    "phishing": true,
+    "flags": [
+      "The real SSF uses an official government domain (ssf.gov.np) — this one is ssf-gov-services.com, an unaffiliated site.",
+      "Government agencies generally do not resolve identity or benefits issues via emailed forms requesting sensitive identity details.",
+      "A vague 'discrepancy in our records' with no registration/submission number is designed to sound official without being verifiable.",
+      "A 72-hour deadline creates urgency without being so extreme that it feels obviously fake."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h12",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Accounts Payable, Summit Suppliers",
+    "addr": "billing@summitsuppliers.com.np",
+    "subject": "Updated banking details for future payments",
+    "body": "Hello,\n\nAs part of an internal banking transition, please update our payment details for all future invoices to the account information below. This change takes effect with your next payment cycle.\n\nLet us know if you have any questions.\n\nAccounts Payable\nSummit Suppliers",
+    "phishing": true,
+    "flags": [
+      "The domain itself may look correct at a glance, but this pattern — a vendor unexpectedly announcing new banking details by email — is one of the most common and costly business email compromise tactics, regardless of domain.",
+      "Genuine banking changes from a real vendor should always be confirmed by phone, using a number from your own existing official records, not one provided in the email.",
+      "No detailed explanation is given for why the banking transition is happening, and it's paired with a routine, unremarkable tone that lowers suspicion.",
+      "Redirected vendor payments are rarely caught until the real vendor follows up asking why they haven't been paid."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h13",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Microsoft Teams",
+    "addr": "meetings@teams-microsoft-invite.com",
+    "subject": "You've been invited to a meeting: \"Budget Review\"",
+    "body": "Hi,\n\nYou've been invited to a Teams meeting: \"Budget Review\" scheduled for today at 3:00 PM.\n\n[[Join Meeting]]\n\nIf you're unable to join, you can review the meeting notes afterward.\n\nMicrosoft Teams",
+    "phishing": true,
+    "flags": [
+      "Domain is teams-microsoft-invite.com — real Teams invites come from a microsoft.com domain.",
+      "No organizer name is listed, unlike genuine calendar invites which always show who scheduled the meeting.",
+      "A same-day meeting time creates just enough urgency to click without checking your actual calendar first.",
+      "The 'Join Meeting' link most likely leads to a fake Microsoft login page designed to harvest your credentials."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h14",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "Finance Division",
+    "addr": "finance@tu.edu.np",
+    "subject": "Payment received — Semester tuition balance",
+    "body": "Hello,\n\nThis confirms we received your tuition payment of NPR 41,200.00 on August 12, 2026. Your account balance for the semester is now NPR 0.00.\n\nYou can view your full payment history anytime by logging into the student portal directly.\n\nFinance Division, TU",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain matches the university's real .edu.np domain.",
+      "Purely a confirmation of an action already taken, with no request or call to action.",
+      "Directs you to log into the student portal directly rather than clicking an embedded link.",
+      "Specific, consistent details (exact amount, exact date, resulting balance) match what a real receipt would include."
+    ],
+    "channel": "email"
+  },
+  {
+    "id": "h15",
+    "difficulty": "hard",
+    "points": 25,
+    "from": "NLG Insurance",
+    "addr": "service@nlg.com.np",
+    "subject": "Your policy renewal is confirmed",
+    "body": "Hello,\n\nThis confirms your motor policy has been renewed for the upcoming year at the same premium rate as last year. No action is required on your part.\n\nYour updated policy documents will be available in your online account within 5 business days. As always, we'll never ask for your payment details by email.\n\nNLG Insurance Co. Ltd.",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sender domain matches the insurer's real domain (.com.np).",
+      "Explicitly states no action is required — nothing to click, confirm, or verify.",
+      "Notes that they'll never request payment details by email, a clear legitimacy signal.",
+      "Routine, unremarkable renewal confirmation with no urgency or emotional pressure."
+    ],
+    "channel": "email"
+  }
+]

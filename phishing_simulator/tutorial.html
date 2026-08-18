@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/img/phish_logo.svg" type="image/svg+xml" />
+
+    <title>Phish or Miss - How It Works</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/index.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/tutorial.css" />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+      defer
+    ></script>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="brand-mark">
+          <img src="/img/phish_logo.svg" alt="Phish or Miss" />
+        </a>
+        <span class="nav-label"> PHISHING SIMULATOR </span>
+      </div>
+
+      <div class="logo">
+        <a href="index.html"> PHISH OR MISS </a>
+      </div>
+
+      <div class="nav-right">
+        <a href="index.html"> HOME </a>
+        <a href="game.html" class="nav-play"> PLAY → </a>
+      </div>
+    </nav>
+
+    <!-- Main Tutorial Container -->
+    <main class="tutorial-container" id="how-it-works">
+      <!-- Hero Banner -->
+      <section class="tutorial-header">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          <span>SIMULATION GUIDE</span>
+        </div>
+        <h1>How to Play <span>Phish or Miss</span></h1>
+        <p class="lead">
+          A short, hands-on simulation to sharpen your phishing detection
+          skills. Inspect messages, decide quickly, and learn from immediate
+          feedback.
+        </p>
+      </section>
+
+      <!-- Main Content Layout -->
+      <section class="tutorial-grid">
+        <!-- Left Column: Guide & Rules -->
+        <div class="left-col">
+          <div class="guide-card">
+            <h2>Quick Play Overview</h2>
+            <ol class="how-list">
+              <li>
+                <div class="list-num">01</div>
+                <div>
+                  <strong>Six rounds</strong> across three difficulty tiers
+                  (Easy, Medium, Hard).
+                </div>
+              </li>
+              <li>
+                <div class="list-num">02</div>
+                <div>
+                  Each round presents a message (Email, SMS, or Website). Read
+                  the sender, body, and URLs carefully.
+                </div>
+              </li>
+              <li>
+                <div class="list-num">03</div>
+                <div>
+                  Choose <em>Flag as Phishing</em> or
+                  <em>Mark as Legitimate</em> to test your judgment.
+                </div>
+              </li>
+              <li>
+                <div class="list-num">04</div>
+                <div>
+                  Get immediate feedback highlighting exact suspicious
+                  indicators or safe factors.
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="guide-card">
+            <h2>Scoring & Ranks</h2>
+            <p class="card-text">
+              Points are awarded based on difficulty. Aim for a perfect 100
+              points to unlock the top rank:
+              <span class="badge">Certified Threat Hunter</span>.
+            </p>
+          </div>
+
+          <div class="guide-card">
+            <h2>Tips & Tricks</h2>
+            <ul class="tips">
+              <li>
+                <strong>Check the sender address</strong> — display names can
+                lie.
+              </li>
+              <li>
+                <strong>Inspect links carefully</strong> — watch out for
+                typo-squatted domains.
+              </li>
+              <li>
+                <strong>Watch for artificial urgency</strong> — threats of
+                immediate block/suspension.
+              </li>
+              <li>
+                <strong>Analyze tone & quality</strong> — professional brands
+                maintain clear, polished copy.
+              </li>
+              <li>
+                <strong>When in doubt</strong>, treat it as phishing and verify
+                via an official channel.
+              </li>
+            </ul>
+          </div>
+
+          <div class="tutorial-cta">
+            <a href="game.html" class="primary-button">
+              START SIMULATION <span>→</span>
+            </a>
+            <a href="#examples" class="secondary-button">SEE EXAMPLES</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Mock Examples -->
+        <aside class="right-col" id="examples">
+          <h2 class="col-title">Live Examples</h2>
+
+          <!-- Example 1: Gmail -->
+          <div class="example-card">
+            <div class="mock-gmail">
+              <div class="gmail-topbar">
+                <span class="gmail-logo">✉ Gmail</span>
+                <span class="gmail-tag">INBOX</span>
+              </div>
+              <div class="gmail-message">
+                <div class="gmail-avatar">S</div>
+                <div class="gmail-msgmeta">
+                  <div class="gmail-from">
+                    <strong>Support</strong>
+                    <span class="gmail-addr">&lt;support@paypa1.com&gt;</span>
+                  </div>
+                  <div class="gmail-to">to me</div>
+                </div>
+              </div>
+              <div class="gmail-subject">Urgent: Confirm your payment</div>
+              <div class="gmail-body">
+                We noticed a charge of <strong>$199.00</strong>.
+                <span class="flagged">Click here to cancel</span>:
+                <code>https://paypa1.secure-update.example</code>
+              </div>
+            </div>
+            <div class="ex-caption">
+              <span class="phish-tag">PHISHING</span>
+              <strong>Why this is fake:</strong> Impersonated sender, subtle
+              domain typo (<code>paypa1</code> instead of <code>paypal</code>),
+              and artificial urgency.
+            </div>
+          </div>
+
+          <!-- Example 2: WhatsApp / Chat -->
+          <div class="example-card">
+            <div class="mock-whatsapp">
+              <div class="wa-header">
+                <div class="wa-avatar">AM</div>
+                <div class="wa-contact">
+                  <div class="wa-name">Amit Sharma</div>
+                  <div class="wa-number">+977 985-152-0162</div>
+                </div>
+              </div>
+              <div class="wa-chatbg">
+                <div class="wa-bubble">
+                  <div class="wa-bubble-text">
+                    Hey, can you send the invoice to this email:
+                    <span class="flagged">invoices@company-payments.co</span>?
+                  </div>
+                  <div class="wa-bubble-time">9:42 AM</div>
+                </div>
+              </div>
+            </div>
+            <div class="ex-caption safe-caption">
+              <span class="safe-tag">LEGITIMATE</span>
+              <strong>Why this is safe:</strong> Sent from a saved contact with
+              natural context. Always verify unexpected payment address changes.
+            </div>
+          </div>
+
+          <!-- Example 3: Browser Mockup -->
+          <div class="example-card">
+            <div class="mock-browser">
+              <div class="browser-topbar">
+                <span class="browser-dot red"></span>
+                <span class="browser-dot yellow"></span>
+                <span class="browser-dot green"></span>
+              </div>
+              <div class="browser-addressbar">
+                <span class="lock-icon insecure">⚠</span>
+                <span class="browser-url"
+                  >http://secure-bank.example.login.verify-account.com</span
+                >
+              </div>
+              <div class="browser-page">
+                <div class="page-brand">Nabil Bank</div>
+                <div class="page-heading">Account Verification Required</div>
+              </div>
+            </div>
+            <div class="ex-caption">
+              <span class="phish-tag">PHISHING</span>
+              <strong>Why this is fake:</strong> Suspicious nested hostnames
+              attempting to obscure the actual domain path.
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="qa-card">
+            <h4>Can I play more than once?</h4>
+            <p>
+              Yes — you can restart anytime. Your highest score and progress are
+              tracked locally in your browser session.
+            </p>
+          </div>
+          <div class="qa-card">
+            <h4>What does the feedback show?</h4>
+            <p>
+              After every round, you'll receive a detailed breakdown showing
+              flagged elements or key reasons why a message was safe.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-main">
+      <span class="credits-main">
+        Made by
+        <a
+          href="https://sauhardabajra.netlify.app"
+          target="_blank"
+          id="sauharda"
+        >
+          Sauharda Bajracharya
+        </a>
+        & Team
+      </span>
+
+      <div class="footer-socials">
+        <div class="footer-logo">
+          <img src="/img/phish_logo.svg" alt="Logo" id="logo" />
+        </div>
+
+        <a
+          href="https://www.instagram.com/sauharda.bajracharya/"
+          target="_blank"
+        >
+          <span id="instagram">
+            <img
+              src="https://assets-global.website-files.com/605d01759b2d0182669e8304/60a428ed88bdb53d8bdf7d5b_ins%20icon.svg"
+              alt="Instagram"
+              class="instagram"
+            />
+            Instagram
+          </span>
+        </a>
+      </div>
+
+      <span class="mail">
+        Contact:
+        <a href="mailto:phishormiss@gmail.com" target="_blank" id="gmail">
+          phishormiss@gmail.com
+        </a>
+      </span>
+
+      <span class="copyright"> &copy; 2026 Phish or Miss </span>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script>
+      /* Lenis Smooth Scroll */
+      const lenis = new Lenis({
+        duration: 1.2,
+        smoothWheel: true,
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+
+      /* GSAP Entrance Animations */
+      gsap.from(".navbar", {
+        y: -40,
+        opacity: 0,
+        duration: 1,
+        ease: "power3.out",
+      });
+
+      gsap.from(".tutorial-header > *", {
+        y: 35,
+        opacity: 0,
+        duration: 0.9,
+        stagger: 0.12,
+        delay: 0.2,
+        ease: "power3.out",
+      });
+
+      gsap.from(".guide-card", {
+        y: 30,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.15,
+        delay: 0.4,
+        ease: "power3.out",
+      });
+
+      gsap.from(".example-card", {
+        y: 40,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.15,
+        delay: 0.5,
+        ease: "power3.out",
+      });
+    </script>
+    <script src="/js/index.js"></script>
+  </body>
+</html>

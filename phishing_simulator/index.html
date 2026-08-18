@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/img/phish_logo.svg" type="image/svg+xml" />
+    <title>Phish or Miss</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/index.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+      defer
+    ></script>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="#" class="brand-mark">
+          <img src="/img/phish_logo.svg" alt="Phish or Miss" />
+        </a>
+        <span class="nav-label"> PHISHING SIMULATOR </span>
+      </div>
+
+      <div class="logo">
+        <a href="#"> PHISH OR MISS </a>
+      </div>
+
+      <div class="nav-right">
+        <a href="tutorial.html"> HOW IT WORKS </a>
+        <a href="game.html" class="nav-play" id="play"> PLAY → </a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="hero-section" id="game">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            CYBERSECURITY SIMULATION
+          </div>
+
+          <h1>
+            YOUR INBOX.
+            <br />
+            <span>YOUR DECISION.</span>
+          </h1>
+
+          <p class="hero-description">
+            Not every email is what it seems. Inspect the sender, analyze the
+            message, and decide whether you should trust it or take the bait.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="game.html" class="primary-button">
+              START SIMULATION
+              <span>→</span>
+            </a>
+
+            <a href="tutorial.html" class="secondary-button"> HOW TO PLAY </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>06</strong>
+              <span>ROUNDS</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="hero-stat">
+              <strong>03</strong>
+              <span>LEVELS</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="hero-stat">
+              <strong>100</strong>
+              <span>MAX SCORE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-main">
+      <span class="credits-main">
+        Made by
+        <a
+          href="https://sauhardabajra.netlify.app"
+          target="_blank"
+          id="sauharda"
+        >
+          Sauharda Bajracharya</a
+        >
+        & Team
+      </span>
+
+      <div class="footer-socials">
+        <div class="footer-logo">
+          <img src="/img/fish_logo.svg" alt="Logo" id="logo" />
+        </div>
+        <a
+          href="https://www.instagram.com/sauharda.bajracharya/"
+          target="_blank"
+        >
+          <span id="instagram">
+            <img
+              src="https://assets-global.website-files.com/605d01759b2d0182669e8304/60a428ed88bdb53d8bdf7d5b_ins%20icon.svg"
+              alt="Instagram"
+              class="instagram"
+            />
+            Instagram</span
+          >
+        </a>
+      </div>
+
+      <span class="mail"
+        >Contact:
+        <a href="mailto:phishormiss@gmail.com" target="_blank" id="gmail"
+          >phishormiss@gmail.com</a
+        >
+      </span>
+      <span class="copyright">&copy; 2026 Phish or Miss</span>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script>
+      /* Lenis */
+      const lenis = new Lenis({
+        duration: 1.2,
+        smoothWheel: true,
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+
+      /* GSAP */
+      gsap.from(".navbar", {
+        y: -40,
+        opacity: 0,
+        duration: 1,
+        ease: "power3.out",
+      });
+
+      gsap.from(".hero-copy > *", {
+        y: 35,
+        opacity: 0,
+        duration: 0.9,
+        stagger: 0.12,
+        delay: 0.2,
+        ease: "power3.out",
+      });
+    </script>
+  </body>
+</html>

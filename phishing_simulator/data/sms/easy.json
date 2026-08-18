@@ -1,0 +1,106 @@
+[
+  {
+    "id": "s-e1",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "sms",
+    "contactName": "Bank Alert",
+    "phoneNumber": "+977 985-152-7219",
+    "time": "9:14 AM",
+    "body": "Your account has been [[suspended]] due to unusual activity. Verify now to restore access: \n[[bit.ly/verify-acc123]]",
+    "phishing": true,
+    "flags": [
+      "Uses a shortened link (bit.ly) that hides the real destination — a huge red flag for anything account-related.",
+      "No bank name is given (just 'Bank Alert') — legitimate Nepali banks like Nabil, Global IME, or Everest always identify themselves clearly.",
+      "Vague 'unusual activity' with no specifics, designed to create fear.",
+      "Legitimate banks direct you to their official app or a known website (e.g., .com.np), never a shortened link in a text."
+    ]
+  },
+  {
+    "id": "s-e2",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "sms",
+    "contactName": "Nepal Post",
+    "phoneNumber": "+977 984-154-8852",
+    "time": "11:32 AM",
+    "body": "Nepal Post: Your package has a [[NPR 350 customs fee]] pending. Pay here to release shipment: [[nepalpost-fee.xyz]]",
+    "phishing": true,
+    "flags": [
+      "Domain is nepalpost-fee.xyz — the official Nepal Post uses postal service sites like nepalpost.gov.np, not a .xyz domain.",
+      "A small, believable fee amount (NPR 350) is a deliberate tactic to feel low-risk enough to pay without thinking.",
+      "No tracking number or package details, which real shipping notices include.",
+      "Postal services do not collect customs fees via suspicious web links sent over SMS."
+    ]
+  },
+  {
+    "id": "s-e3",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "sms",
+    "contactName": "Mom",
+    "phoneNumber": "+977 985-153-6390",
+    "time": "6:47 PM",
+    "body": "Running about 10 mins late, so sorry! See you soon ❤️",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "Sent from a saved personal contact ('Mom'), not an unknown short code or random service.",
+      "No links, no requests for information, nothing to click.",
+      "Casual, personal tone consistent with a real text from a family member.",
+      "No urgency tactics or financial requests of any kind."
+    ]
+  },
+  {
+    "id": "s-e4",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "sms",
+    "contactName": "Netflix",
+    "phoneNumber": "Netflix Customer Service",
+    "time": "2:05 PM",
+    "body": "Your payment failed. Update billing info now to avoid suspension: [[netflix-bilIing.info/update]]",
+    "phishing": true,
+    "flags": [
+      "Domain is netflix-billing.info — Netflix billing is only ever handled inside the app or at netflix.com.",
+      "Netflix doesn't send billing update links via random 10-digit mobile numbers — this channel alone is a strong tell.",
+      "Threat of 'suspension' is used to create urgency and prevent careful checking.",
+      "No account-specific detail like which card or plan is affected."
+    ]
+  },
+  {
+    "id": "s-e5",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "sms",
+    "contactName": "Dr. Shrestha's Clinic",
+    "phoneNumber": "+977 985-152-0162",
+    "time": "10:00 AM",
+    "body": "Reminder: your appointment is tomorrow at 2:00 PM. Reply C to confirm or R to reschedule.",
+    "phishing": false,
+    "flags": [],
+    "safeReasons": [
+      "From a saved, known contact for a local medical clinic you'd expect appointment reminders from.",
+      "No links at all — just a simple reply-based confirmation.",
+      "Specific, low-stakes, and consistent with a routine appointment reminder.",
+      "No requests for personal, financial, or account information."
+    ]
+  },
+  {
+    "id": "s-e6",
+    "difficulty": "easy",
+    "points": 10,
+    "channel": "sms",
+    "contactName": "Kanye West",
+    "phoneNumber": "+1 212-333-8000",
+    "time": "4:15 PM",
+    "body": "Yo it's Kanye West. I swear it's really me, I'm stuck right now and need [[$100]] to get home. Send it here: [[bit.ly/help-kanye]]",
+    "phishing": true,
+    "flags": [
+      "Classic celebrity impersonation scam asking for urgent money transfers.",
+      "Uses a shortened link (bit.ly) to hide the payment destination.",
+      "Claims to be a wealthy celebrity needing a small sum of money to travel, which is completely unrealistic.",
+      "Sent from an unverified 10-digit mobile number."
+    ]
+  }
+]
