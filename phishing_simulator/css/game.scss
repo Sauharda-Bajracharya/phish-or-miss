@@ -345,6 +345,13 @@ $sans: "IBM Plex Sans", sans-serif;
     animation: flagpop 0.5s ease;
   }
 
+  .flaggedsafe {
+    background: rgba(79, 174, 140, 0.16);
+    border-bottom: 1.5px solid $safe;
+    padding: 0 2px;
+    animation: flagpop 0.5s ease;
+  }
+
   /* ---------- Verdict controls ---------- */
   .verdict-row {
     display: flex;
@@ -1025,4 +1032,11 @@ $sans: "IBM Plex Sans", sans-serif;
     text-transform: uppercase;
     margin-top: 14px;
   }
+}
+
+.flagged-addr {
+  background: rgba(224, 87, 90, 0.16);
+  border-bottom: 1.5px solid $danger;
+  padding: 0 2px;
+  animation: flagpop 0.5s ease;
 }

@@ -85,5 +85,45 @@
       "The real NIC Asia domain is simply nicasia.com, with nothing appended before or after it.",
       "This subdomain trick is increasingly common because most people stop checking once they see 'https' and a lock icon."
     ]
-  }
+  },
+  {
+  "id": "w-m6",
+  "difficulty": "medium",
+  "points": 15,
+  "channel": "website",
+  "brand": "Instagram",
+  "pageTitle": "Sponsored · Instagram - Log in to see photos and videos",
+  "searchQuery": "instagram login",
+  "https": true,
+  "displayUrl": "instagram.com",
+  "url": "https://[[inst𝑎gram.com]]/accounts/login",
+  "phishing": true,
+  "flags": [
+    "Look very closely at the 'a' in the domain — it's actually a Mathematical Italic Small A (U+1D44E), not the regular Latin 'a'. In most fonts they're indistinguishable to the eye.",
+    "This is called an IDN homograph attack: swapping one letter for a lookalike character from another alphabet creates a completely different domain that just looks identical.",
+    "It's technically a different website from instagram.com — browsers may even show it in a punycode form like 'xn--instgram-...' if you inspect it carefully, since 'inst𝑎gram.com' isn't valid plain ASCII.",
+    "This is the hardest tier of visual trick because there's nothing 'wrong' to spot in the usual sense — no extra words, no wrong TLD, no missing padlock. The only tell is a single character in a different script.",
+    "Sponsored ads are especially risky for this trick since attackers can buy the ad slot and put whatever they want as the display text, while the real link goes to the lookalike domain."
+  ]
+},
+{
+  "id": "w-m7",
+  "difficulty": "medium",
+  "points": 15,
+  "channel": "website",
+  "brand": "Instagram",
+  "pageTitle": "Sponsored · Instagram - Log in to see photos and videos",
+  "searchQuery": "instagram login",
+  "https": true,
+  "displayUrl": "instagram.com",
+  "url": "https://[[www.instagram.com]]/accounts/login",
+  "phishing": false,
+  "flags": [],
+  "safeReasons": [
+    "Every character in this domain is standard Latin ASCII — no mixed-script substitution.",
+    "Domain is www.instagram.com — Meta's real, verified domain.",
+    "Displayed ad text and actual link destination match exactly.",
+    "Sponsored tag alone isn't the danger here — Instagram/Meta does buy its own brand-protection ads — the danger is only when the underlying link doesn't match the real domain, letter for letter."
+  ]
+}
 ]

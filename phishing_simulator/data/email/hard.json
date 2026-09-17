@@ -6,7 +6,7 @@
     "from": "Ramesh Adhikari, CFO",
     "addr": "ramesh.adhikari.cfo@outlook.com",
     "subject": "Quick favor — are you at your desk?",
-    "body": "Hi,\n\nAre you at your desk? I'm stuck in back-to-back meetings and need something handled quietly before end of day. Can you purchase four NPR 25,000 Daraz gift vouchers for a client appreciation gift and send me the codes? I'll explain the accounting when I'm free.\n\nPlease don't mention this in the team chat — I want it to be a surprise.\n\nThanks,\nRamesh",
+    "body": "Hi,\n\nAre you at your desk? I'm stuck in back-to-back meetings and need something [[handled quietly before end of day]]. Can you [[purchase four NPR 25,000 Daraz gift vouchers]] for a client appreciation gift and [[send me the codes]]? I'll explain the accounting when I'm free.\n\nPlease [[don't mention this in the team chat]] — I want it to be a surprise.\n\nThanks,\nRamesh",
     "phishing": true,
     "flags": [
       "A free personal email address (outlook.com) claiming to be a CFO — executives use official corporate accounts.",
@@ -23,7 +23,7 @@
     "from": "Financial Aid Office",
     "addr": "aid@tu-portal.com",
     "subject": "Your scholarship disbursement requires verification",
-    "body": "Dear Student,\n\nYour semester scholarship disbursement of NPR 45,000.00 is ready for processing. To prevent delays, please verify your bank account details through the student portal link below within 48 hours.\n\n[[Verify Banking Details]]\n\nDelays may result in your disbursement being returned to the university administration.\n\nOffice of Financial Aid",
+    "body": "Dear Student,\n\nYour semester scholarship disbursement of [[NPR 45,000.00]] is ready for processing. To prevent delays, please [[verify your bank account details]] through the student portal link below within [[48 hours]].\n\n[[Verify Banking Details]]\n\nDelays may result in your [[disbursement being returned to the university administration]].\n\nOffice of Financial Aid",
     "phishing": true,
     "flags": [
       "Real university domains end in .edu.np (like tu.edu.np) — this one uses a separate lookalike site, tu-portal.com.",
@@ -58,7 +58,7 @@
     "from": "Sunita Shrestha, CEO",
     "addr": "sunita.shrestha@yourcompany-inc.com.np",
     "subject": "Confidential — need this handled today",
-    "body": "Hi,\n\nI'm finalizing an acquisition and need to send a time-sensitive bank transfer to our legal counsel today. I'm traveling and can't access the usual approval system. Can you initiate a transfer of NPR 4,850,000 to the account I'll send separately? This needs to stay strictly between us until the announcement.\n\nCall me only if absolutely necessary — I'm mostly in meetings.\n\nSunita",
+    "body": "Hi,\n\nI'm finalizing an acquisition and need to send a [[time-sensitive bank transfer]] to our legal counsel today. I'm traveling and [[can't access the usual approval system]]. Can you [[initiate a transfer of NPR 4,850,000]] to the account I'll send separately? This needs to [[stay strictly between us]] until the announcement.\n\n[[Call me only if absolutely necessary]] — I'm mostly in meetings.\n\nSunita",
     "phishing": true,
     "flags": [
       "Domain is yourcompany-inc.com.np — one hyphen off from the real company domain, easy to miss at a glance.",
@@ -75,7 +75,7 @@
     "from": "IT Service Desk",
     "addr": "itsupport@yourcompany.it-servicedesk.com",
     "subject": "Multi-factor authentication reset required",
-    "body": "Hello,\n\nAs part of a routine security update, all employees must re-register their multi-factor authentication device by end of week. Failure to do so may result in loss of access to email and internal systems.\n\n[[Re-register My MFA Device]]\n\nIT Service Desk",
+    "body": "Hello,\n\nAs part of a routine security update, all employees must [[re-register their multi-factor authentication device]] by [[end of week]]. Failure to do so may result in [[loss of access to email and internal systems]].\n\n[[Re-register My MFA Device]]\n\nIT Service Desk",
     "phishing": true,
     "flags": [
       "The domain is a subdomain trick — 'yourcompany.it-servicedesk.com' is actually owned by it-servicedesk.com, not your company.",
@@ -92,7 +92,7 @@
     "from": "Office of the Dean",
     "addr": "dean.office@ku.edu.np.verify-status.com",
     "subject": "You have been awarded a NPR 50,000 merit scholarship",
-    "body": "Dear Student,\n\nCongratulations — based on your academic performance, you've been awarded a NPR 50,000 merit scholarship for the upcoming semester.\n\nTo process your disbursement, please confirm your citizenship details and banking information through the secure form below within 5 business days.\n\n[[Confirm My Details]]\n\nOffice of the Dean",
+    "body": "Dear Student,\n\nCongratulations — based on your academic performance, you've been awarded a [[NPR 50,000 merit scholarship]] for the upcoming semester.\n\nTo process your disbursement, please [[confirm your citizenship details and banking information]] through the secure form below within [[5 business days]].\n\n[[Confirm My Details]]\n\nOffice of the Dean",
     "phishing": true,
     "flags": [
       "The domain looks like it includes ku.edu.np, but the real domain is actually 'verify-status.com' — everything before the final '.com' is just a subdomain designed to look legitimate.",
@@ -162,7 +162,7 @@
     "from": "Prof. Bikash Sharma",
     "addr": "b.sharma@ku.edu.np.gradesubmit.net",
     "subject": "Re: Your extension request for the final paper",
-    "body": "Hi,\n\nFollowing up on your extension request — I can grant a short extension, but I'll need you to log into the shared grading portal to submit your updated timeline and confirm your student ID.\n\n[[Access Grading Portal]]\n\nPlease do this by tomorrow so I can update my records.\n\nProf. Sharma",
+    "body": "Hi,\n\nFollowing up on your [[extension request]] — I can grant a short extension, but I'll need you to [[log into the shared grading portal]] to submit your updated timeline and [[confirm your student ID]].\n\n[[Access Grading Portal]]\n\nPlease do this [[by tomorrow]] so I can update my records.\n\nProf. Sharma",
     "phishing": true,
     "flags": [
       "The domain looks like it ends in .edu.np, but the actual domain is 'gradesubmit.net' — the .edu.np portion is just a subdomain designed to look authentic.",
@@ -179,7 +179,7 @@
     "from": "Social Security Fund",
     "addr": "benefits@ssf-gov-services.com",
     "subject": "Your benefits are suspended pending identity verification",
-    "body": "Dear Beneficiary,\n\nDue to a discrepancy in our records, your SSF contributions and benefits have been suspended pending identity verification. To reinstate your benefits, please confirm your Citizenship details and Date of Birth using the secure form below within 72 hours.\n\n[[Verify My Identity]]\n\nSocial Security Fund (SSF)",
+    "body": "Dear Beneficiary,\n\nDue to a [[discrepancy in our records]], your SSF contributions and benefits have been [[suspended pending identity verification]]. To reinstate your benefits, please [[confirm your Citizenship details and Date of Birth]] using the secure form below within [[72 hours]].\n\n[[Verify My Identity]]\n\nSocial Security Fund (SSF)",
     "phishing": true,
     "flags": [
       "The real SSF uses an official government domain (ssf.gov.np) — this one is ssf-gov-services.com, an unaffiliated site.",
@@ -213,7 +213,7 @@
     "from": "Microsoft Teams",
     "addr": "meetings@teams-microsoft-invite.com",
     "subject": "You've been invited to a meeting: \"Budget Review\"",
-    "body": "Hi,\n\nYou've been invited to a Teams meeting: \"Budget Review\" scheduled for today at 3:00 PM.\n\n[[Join Meeting]]\n\nIf you're unable to join, you can review the meeting notes afterward.\n\nMicrosoft Teams",
+    "body": "Hi,\n\nYou've been invited to a Teams meeting: \"Budget Review\" scheduled for [[today at 3:00 PM]].\n\n[[Join Meeting]]\n\nIf you're unable to join, you can review the meeting notes afterward.\n\nMicrosoft Teams",
     "phishing": true,
     "flags": [
       "Domain is teams-microsoft-invite.com — real Teams invites come from a microsoft.com domain.",

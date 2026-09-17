@@ -23,7 +23,7 @@
     "from": "Instagram Team",
     "addr": "badge-support@instagram-verify-official.com",
     "subject": "Congratulations! You qualify for the blue verification badge",
-    "body": "Hello,\n\nBased on your activity, your account [[qualifies for a free verification badge]]. To claim it, confirm your login details within 48 hours or your eligibility will expire.\n\n[[Claim My Badge]]\n\nInstagram Team",
+    "body": "Hello,\n\nBased on your activity, your account [[qualifies for a free verification badge]]. To claim it, [[confirm your login details]] within [[48 hours]] or your eligibility will expire.\n\n[[Claim My Badge]]\n\nInstagram Team",
     "phishing": true,
     "flags": [
       "Domain is instagram-verify-official.com — Instagram never verifies through a separate site like this.",
@@ -40,7 +40,7 @@
     "from": "Account Security",
     "addr": "alert@secure-nabilbankverify.info",
     "subject": "URGENT!! Suspicious transaction of NPR 8,990 blocked",
-    "body": "Dear Customer,\n\nWe blocked a suspicious transaction of [[NPR 8,990.00]] on your debit card. If this wasnt you [[plz]] click below to secure you're account immediately or it will be [[suspended in 1 hour]].\n\n[[Verify Account >>]]\n\nThank you for banking with us.",
+    "body": "Dear Customer,\n\nWe blocked a suspicious transaction of [[NPR 8,990.00]] on your debit card. If this wasnt you [[plz]] click below to secure [[you're account]] immediately or it will be [[suspended in 1 hour]].\n\n[[Verify Account >>]]\n\nThank you for banking with us.",
     "phishing": true,
     "flags": [
       "Domain ends in .info and includes 'secure-nabilbankverify' — not a real bank domain like nabilbank.com.",
@@ -57,7 +57,7 @@
     "from": "eSewa Support",
     "addr": "service@esewa-disputes-center.com",
     "subject": "A dispute has been filed against your account",
-    "body": "Dear User,\n\nA user has filed a dispute against a recent transaction. Your wallet account has been [[temporarily limited]] until this is resolved.\n\n[[Respond to Dispute]]\n\nFailure to respond within 24 hours will result in permanent account closure.\n\neSewa Resolution Center",
+    "body": "Dear User,\n\nA user has filed a dispute against a recent transaction. Your wallet account has been [[temporarily limited]] until this is resolved.\n\n[[Respond to Dispute]]\n\nFailure to respond within [[24 hours]] will result in [[permanent account closure]].\n\neSewa Resolution Center",
     "phishing": true,
     "flags": [
       "Domain is esewa-disputes-center.com, not esewa.com.np.",
@@ -74,7 +74,7 @@
     "from": "Netflix Billing",
     "addr": "billing@netflix-paymentupdate.com",
     "subject": "Your payment was declined — update now to avoid interruption",
-    "body": "Hi,\n\nWe were unable to process your last payment. To avoid [[interruption of your membership]], please update your payment details immediately.\n\n[[Update Payment Info]]\n\nYour access will be suspended in 24 hours if no action is taken.\n\nNetflix",
+    "body": "Hi,\n\nWe were unable to process your last payment. To avoid [[interruption of your membership]], please update your payment details immediately.\n\n[[Update Payment Info]]\n\nYour access will be [[suspended in 24 hours]] if no action is taken.\n\nNetflix",
     "phishing": true,
     "flags": [
       "Domain is netflix-paymentupdate.com — Netflix billing issues are always handled inside the app or at netflix.com directly.",
@@ -91,7 +91,7 @@
     "from": "Daraz Delivery",
     "addr": "support@daraz-express-delivery.com",
     "subject": "Your package could not be delivered",
-    "body": "Hello,\n\nOur courier attempted to deliver your package in Kathmandu today but was unable to reach you. Your order is now on hold.\n\nTo reschedule delivery, please confirm your address and payment details within [[24 hours]] or your order will be returned to sender.\n\n[[Reschedule My Delivery]]\n\nDaraz Express Team",
+    "body": "Hello,\n\nOur courier attempted to deliver your package in Kathmandu today but was unable to reach you. Your order is now on hold.\n\nTo reschedule delivery, please [[confirm your address and payment details]] within [[24 hours]] or your order will be returned to sender.\n\n[[Reschedule My Delivery]]\n\nDaraz Express Team",
     "phishing": true,
     "flags": [
       "Domain is daraz-express-delivery.com — not official daraz.com.np.",
@@ -108,7 +108,7 @@
     "from": "Apple Support",
     "addr": "appleid-support@apple-account-verify.com",
     "subject": "Your Apple ID has been locked",
-    "body": "Dear Customer,\n\nWe've detected suspicious activity on your Apple ID and have temporarily locked it for your protection.\n\nTo restore access, please verify your identity within [[24 hours]] by confirming your payment information.\n\n[[Unlock My Apple ID]]\n\nApple Support",
+    "body": "Dear Customer,\n\nWe've detected suspicious activity on your Apple ID and have temporarily locked it for your protection.\n\nTo restore access, please verify your identity within [[24 hours]] by [[confirming your payment information]].\n\n[[Unlock My Apple ID]]\n\nApple Support",
     "phishing": true,
     "flags": [
       "Domain is not apple.com — it's a lookalike (apple-account-verify.com).",
@@ -125,7 +125,7 @@
     "from": "Inland Revenue Department",
     "addr": "collections@ird-taxpayer-relief.org",
     "subject": "Final notice: unpaid taxes — legal action pending",
-    "body": "NOTICE OF UNPAID BALANCE\n\nOur records show you owe [[NPR 12,470.00]] in unpaid taxes. Failure to respond within [[48 hours]] will result in legal action and possible arrest warrant.\n\n[[Resolve My Balance Now]]\n\nTaxpayer Relief Division",
+    "body": "NOTICE OF UNPAID BALANCE\n\nOur records show you owe [[NPR 12,470.00]] in unpaid taxes. Failure to respond within [[48 hours]] will result in [[legal action and possible arrest warrant]].\n\n[[Resolve My Balance Now]]\n\nTaxpayer Relief Division",
     "phishing": true,
     "flags": [
       "The real IRD never initiates contact about a balance due by email with direct payment links, nor threatens sudden arrest via email.",
@@ -142,7 +142,7 @@
     "from": "International Prize Committee",
     "addr": "claims@global-lottery-winners.net",
     "subject": "CONGRATULATIONS! You've won NPR 1,000,000",
-    "body": "Dear Winner,\n\nYour email address has been randomly selected to receive [[NPR 1,000,000.00]] in our International Lottery. To claim your prize, reply with your full name, citizenship details, and a processing fee of NPR 2,500.\n\nClaim within 5 days or forfeit your winnings.\n\nInternational Prize Committee",
+    "body": "Dear Winner,\n\nYour email address has been randomly selected to receive [[NPR 1,000,000.00]] in our International Lottery. To claim your prize, reply with your [[full name, citizenship details]], and a [[processing fee of NPR 2,500]].\n\nClaim within [[5 days]] or forfeit your winnings.\n\nInternational Prize Committee",
     "phishing": true,
     "flags": [
       "You can't win a lottery or sweepstakes you never entered.",
@@ -213,7 +213,7 @@
     "from": "DHL Nepal Delivery",
     "addr": "notice@dhl-redelivery-fee.com",
     "subject": "Redelivery fee required to release your package",
-    "body": "Dear Customer,\n\nYour package is being held at our Kathmandu hub. A redelivery fee of [[NPR 250]] is required to release it for delivery.\n\n[[Pay Redelivery Fee]]\n\nUnpaid packages will be returned after 3 days.\n\nDHL Customer Service",
+    "body": "Dear Customer,\n\nYour package is being held at our Kathmandu hub. A [[redelivery fee of NPR 250]] is required to release it for delivery.\n\n[[Pay Redelivery Fee]]\n\nUnpaid packages will be returned after [[3 days]].\n\nDHL Customer Service",
     "phishing": true,
     "flags": [
       "Domain is dhl-redelivery-fee.com — not dhl.com or dhl.com.np.",
@@ -228,9 +228,9 @@
     "difficulty": "easy",
     "points": 10,
     "from": "WhatsApp",
-    "addr": "security@whatsapp-verification-code.com",
+    "addr": " security@whatsapp-verification-code.com ",
     "subject": "Your verification code was requested — confirm it's you",
-    "body": "Hi,\n\nSomeone requested a verification code for your WhatsApp account. If this was you, reply to this email with the [[6-digit code]] sent to your phone to confirm your identity.\n\nIf you didn't request this, ignore this message.\n\nWhatsApp Security",
+    "body": "Hi,\n\nSomeone requested a verification code for your WhatsApp account. If this was you, [[reply to this email with the 6-digit code]] sent to your phone to confirm your identity.\n\nIf you didn't request this, ignore this message.\n\nWhatsApp Security",
     "phishing": true,
     "flags": [
       "WhatsApp never asks you to reply to an email with a verification code — codes are entered only in the app.",

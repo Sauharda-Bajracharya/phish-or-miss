@@ -10,36 +10,31 @@ const TIER_INTRO = {
   },
 };
 
-// Simple localStorage-based shim for window.storage so the leaderboard works
-// even when no platform-provided storage API exists. Methods mirror the
-// async shape used elsewhere (list/get/set) and accept the same parameters
-// (extra args are ignored).
+// Storage Shim for Leaderboard
 if (typeof window !== "undefined" && !window.storage) {
   window.storage = {
-    async list(prefix = "", _includeMeta) {
+    async list(prefix = "") {
       const keys = [];
       for (let i = 0; i < localStorage.length; i++) {
         const k = localStorage.key(i);
         if (k && k.startsWith(prefix)) keys.push(k);
       }
-      // Keep API shape { keys: [...] }
       return { keys };
     },
-    async get(key, _meta) {
+    async get(key) {
       const v = localStorage.getItem(key);
       return v === null ? null : { value: v };
     },
-    async set(key, value, _meta) {
+    async set(key, value) {
       localStorage.setItem(key, value);
       return true;
     },
-    async remove(key, _meta) {
+    async remove(key) {
       localStorage.removeItem(key);
       return true;
     },
   };
 }
-
 
 const CHANNELS = ["email", "sms", "website"];
 const CHANNEL_LABEL = {
@@ -81,8 +76,6 @@ function shuffle(arr) {
 }
 
 function buildTierRounds(tier) {
-  // Pick ROUNDS_PER_TIER distinct channels at random, then one random scenario
-  // from each — so every playthrough mixes emails, texts, and websites differently.
   const channels = shuffle(CHANNELS).slice(0, ROUNDS_PER_TIER);
   return channels.map((ch) => shuffle(DATA[ch][tier])[0]);
 }
@@ -155,15 +148,15 @@ function updateStats() {
   }
 }
 
-// The text that should be inspected/highlighted differs per channel:
-// email & sms → the message body. website → the address-bar URL itself.
 function revealSource(e) {
   return e.channel === "website" ? e.url : e.body;
 }
 
-function highlightText(text) {
-  return text.replace(/\[\[(.+?)\]\]/g, '<span class="flagged">$1</span>');
+function highlightText(text, isPhishing) {
+  const cls = isPhishing ? "flagged" : "flaggedsafe";
+  return text.replace(/\[\[(.+?)\]\]/g, `<span class="${cls}">$1</span>`);
 }
+
 function plainText(text) {
   return text.replace(/\[\[(.+?)\]\]/g, "$1");
 }
@@ -173,6 +166,7 @@ function queueLabel(e) {
   if (e.channel === "sms") return e.contactName;
   return e.brand;
 }
+
 function queueSub(e) {
   if (e.channel === "email") return e.subject;
   if (e.channel === "sms") return plainText(e.body);
@@ -198,8 +192,6 @@ function renderListPane() {
   return html;
 }
 
-// ---------- Channel-specific mockups ----------
-
 function initials(name) {
   return name
     .split(" ")
@@ -213,9 +205,7 @@ function initials(name) {
 function renderGmailMock(e) {
   return `
     <div class="mock-gmail">
-      <div class="gmail-topbar">
-        <span class="gmail-logo">✉ Gmail</span>
-      </div>
+      <div class="gmail-topbar"><span class="gmail-logo">✉ Gmail</span></div>
       <div class="gmail-message">
         <div class="gmail-avatar">${(e.from[0] || "?").toUpperCase()}</div>
         <div class="gmail-msgmeta">
@@ -285,10 +275,7 @@ function renderMock(e) {
   return renderBrowserMock(e);
 }
 
-// -----------------------------------------------
-
 function renderRound() {
-  // check for a level transition before this round
   if (idx > 0 && idx < order.length) {
     const prevTier = order[idx - 1].difficulty;
     const curTier = order[idx].difficulty;
@@ -319,14 +306,11 @@ function renderRound() {
           <div class="diff-tag ${e.difficulty}">${TIER_LABEL[e.difficulty]} · ${e.points} pts</div>
           <div class="channel-label">${CHANNEL_ICON[e.channel]} ${CHANNEL_LABEL[e.channel]}</div>
         </div>
-
         ${renderMock(e)}
-
         <div class="verdict-row">
           <button class="vbtn phish" id="btnPhish">🚩 Flag as phishing</button>
           <button class="vbtn legit" id="btnLegit">✓ Mark as legitimate</button>
         </div>
-
         <div class="result" id="resultBox"></div>
       </div>
     </div>
@@ -364,7 +348,7 @@ function submitVerdict(userSaysPhish, e) {
   document.getElementById("btnLegit").disabled = true;
 
   const bodyEl = document.getElementById("channelBody");
-  bodyEl.innerHTML = highlightText(revealSource(e));
+  bodyEl.innerHTML = highlightText(revealSource(e), e.phishing);
 
   const box = document.getElementById("resultBox");
   box.classList.add("show");
@@ -450,10 +434,24 @@ async function renderEnd() {
   loadLeaderboard();
 }
 
+async function deleteScore(key, name) {
+  const confirmed = window.confirm(
+    `Are you sure you want to remove "${name}" from the leaderboard?`,
+  );
+  if (!confirmed) return;
+
+  try {
+    await window.storage.remove(key);
+    await loadLeaderboard();
+  } catch (err) {
+    alert("Could not remove the entry.");
+  }
+}
+
 async function loadLeaderboard() {
   const lbList = document.getElementById("lbList");
   try {
-    const res = await window.storage.list("score:", true);
+    const res = await window.storage.list("score:");
     if (!res || !res.keys || res.keys.length === 0) {
       lbList.innerHTML = `<div class="lb-row"><span></span><span>No scores yet — be the first!</span><span></span></div>`;
       return;
@@ -461,41 +459,28 @@ async function loadLeaderboard() {
 
     const now = Date.now();
     const DAY_MS = 24 * 60 * 60 * 1000;
-    const recent = [];
+    const items = [];
 
-    // Fetch entries along with their keys so expired items can be removed or archived
     for (const key of res.keys) {
       try {
-        const r = await window.storage.get(key, true);
+        const r = await window.storage.get(key);
         if (r && r.value) {
-          const parsed = JSON.parse(r.value);
-          // Attach storage key so we can remove/archive expired items
-          recent.push({ key, entry: parsed });
+          const entry = JSON.parse(r.value);
+          items.push({ key, entry });
         }
-      } catch (e) {
-        // skip missing/broken entries
-      }
+      } catch (e) {}
     }
 
-    // Remove entries older than 24 hours to keep storage tidy; archive them first
     const kept = [];
-    for (const { key, entry } of recent) {
+    for (const { key, entry } of items) {
       const ts = Number(entry && entry.ts) || 0;
       if (now - ts > DAY_MS) {
+        await appendToArchive(entry);
         try {
-          // Archive expired entry before removal
-          await appendToArchive(entry);
-        } catch (e) {
-          // ignore archive errors
-        }
-        try {
-          // best-effort cleanup; ignore errors
-          await window.storage.remove(key, true);
-        } catch (e) {
-          /* ignore */
-        }
+          await window.storage.remove(key);
+        } catch (e) {}
       } else {
-        kept.push(entry);
+        kept.push({ key, entry });
       }
     }
 
@@ -504,38 +489,46 @@ async function loadLeaderboard() {
       return;
     }
 
-    // Sort by score desc, then by timestamp asc
-    kept.sort((a, b) => b.score - a.score || a.ts - b.ts);
+    kept.sort(
+      (a, b) => b.entry.score - a.entry.score || a.entry.ts - b.entry.ts,
+    );
     const top = kept.slice(0, 8);
 
     lbList.innerHTML = top
       .map(
-        (e, i) => `
-      <div class="lb-row">
-        <span><span class="lb-rank">${i + 1}</span>${e.name}</span>
-        <span class="lb-score">${e.score} pts</span>
+        (item, i) => `
+      <div class="lb-row" style="display: flex; justify-content: space-between; align-items: center;">
+        <span><span class="lb-rank">${i + 1}</span>${item.entry.name}</span>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <span class="lb-score">${item.entry.score} pts</span>
+          <button class="lb-del-btn" data-key="${item.key}" data-name="${item.entry.name}" title="Remove entry" style="background: none; border: none; color: #ff5555; cursor: pointer; padding: 2px 6px; font-weight: bold;">✕</button>
+        </div>
       </div>
     `,
       )
       .join("");
+
+    // Attach click listeners for deletion
+    document.querySelectorAll(".lb-del-btn").forEach((btn) => {
+      btn.onclick = () => {
+        const key = btn.getAttribute("data-key");
+        const name = btn.getAttribute("data-name");
+        deleteScore(key, name);
+      };
+    });
   } catch (err) {
     lbList.innerHTML = `<div class="lb-row"><span></span><span>Leaderboard unavailable</span><span></span></div>`;
   }
 }
 
-// Append an entry to the persistent archive (stored under key 'score_archive').
-// If this is the first archived entry, trigger a download of the JSON file so
-// the user has a local copy. Deduplicates by ts/name/score to avoid repeats.
 async function appendToArchive(entry) {
   if (!entry) return;
   try {
     const archKey = "score_archive";
     let r = null;
     try {
-      r = await window.storage.get(archKey, true);
-    } catch (e) {
-      r = null;
-    }
+      r = await window.storage.get(archKey);
+    } catch (e) {}
     let arr = [];
     if (r && r.value) {
       try {
@@ -546,17 +539,15 @@ async function appendToArchive(entry) {
       }
     }
     const exists = arr.some(
-      (x) => x.ts === entry.ts && x.name === entry.name && x.score === entry.score,
+      (x) =>
+        x.ts === entry.ts && x.name === entry.name && x.score === entry.score,
     );
     if (!exists) {
       arr.push(entry);
-      await window.storage.set(archKey, JSON.stringify(arr), true);
+      await window.storage.set(archKey, JSON.stringify(arr));
     }
-  } catch (e) {
-    // best-effort; don't block
-  }
+  } catch (e) {}
 }
-
 
 async function submitScore() {
   const input = document.getElementById("nameInput");
@@ -575,19 +566,9 @@ async function submitScore() {
     };
     const key =
       "score:" + entry.ts + "-" + Math.random().toString(36).slice(2, 7);
-    await window.storage.set(key, JSON.stringify(entry), true);
+    await window.storage.set(key, JSON.stringify(entry));
+    await appendToArchive(entry);
 
-    // Also append to the archive for long-term storage and backup before any
-    // deletion happens later. This is best-effort.
-    try {
-      await appendToArchive(entry);
-    } catch (e) {
-      // ignore
-    }
-
-    // Best-effort: POST the new entry to a local server (if running) so the
-    // project folder gets a persistent JSON archive at leaderboard_archive.json.
-    // This request is non-blocking for UX — failure is ignored.
     btn.textContent = "Saved ✓";
     await loadLeaderboard();
   } catch (err) {

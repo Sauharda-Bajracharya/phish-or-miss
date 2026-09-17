@@ -6,7 +6,7 @@
     "from": "Instagram Support",
     "addr": "support@instagrarn.com",
     "subject": "Copyright complaint received on your account",
-    "body": "Hello,\n\nWe received a copyright complaint regarding content posted on your account. Per our policy, accounts with unresolved complaints may be [[restricted from posting]].\n\nTo review the complaint and submit an appeal, please [[log in through this secure form]] within 3 business days.\n\nInstagram Support",
+    "body": "Hello,\n\nWe received a [[copyright complaint]] regarding content posted on your account. Per our policy, accounts with unresolved complaints may be [[restricted from posting]].\n\nTo review the complaint and submit an appeal, please [[log in through this secure form]] within [[3 business days]].\n\nInstagram Support",
     "phishing": true,
     "flags": [
       "Look closely at the domain — 'instagrarn.com' uses 'rn' to imitate the letter 'm'.",
@@ -21,9 +21,9 @@
     "difficulty": "medium",
     "points": 15,
     "from": "Google Storage",
-    "addr": "[[no-reply@acccounts-google-mail.com]]",
+    "addr": "no-reply@acccounts-google-mail.com",
     "subject": "Your Google storage is 99% full",
-    "body": "Hi,\n\nYour Google Account storage is 99% full. Once it reaches 100%, you won't be able to send or receive emails, and backups may stop working.\n\n[[Upgrade Storage]] or [[Free Up Space]] to keep your account running smoothly.\n\nThis message was sent because your storage usage is nearing its limit.\n\nThe Google Team",
+    "body": "Hi,\n\nYour Google Account storage is 99% full. Once it reaches 100%, you won't be able to send or receive emails, and backups may stop working.\n\nUpgrade Storage or Free Up Space to keep your account running smoothly.\n\nThis message was sent because your storage usage is nearing its limit.\n\nThe Google Team",
     "phishing": true,
     "flags": [
       "Domain is acccounts-google-mail.com — real Google alerts come from google.com.",
@@ -40,7 +40,7 @@
     "from": "LinkedIn Talent",
     "addr": "talent@linkedln-careers.com",
     "subject": "You've been selected for an exclusive remote role — $85/hr",
-    "body": "Hi,\n\nBased on your profile, you've been pre-selected for an exclusive remote position paying $85/hr. To proceed, complete the enclosed form with your full name, date of birth, and a copy of your ID for verification.\n\n[[Start Application]]\n\nSpots are limited — respond within 48 hours to secure your interview.\n\nLinkedIn Talent Solutions",
+    "body": "Hi,\n\nBased on your profile, you've been pre-selected for an exclusive remote position paying $85/hr]. To proceed, complete the enclosed form with your full name, date of birth, and a copy of your ID] for verification.\n\nStart Application\n\nSpots are limited — respond within 48 hours] to secure your interview.\n\nLinkedIn Talent Solutions",
     "phishing": true,
     "flags": [
       "Domain 'linkedln-careers.com' swaps an 'i' for an 'l' — easy to miss at a glance.",
@@ -57,7 +57,7 @@
     "from": "X Support",
     "addr": "support@x-policy-review.com",
     "subject": "Your account has been flagged for review",
-    "body": "Hello,\n\nYour account has been flagged during a routine policy review. Some features may be limited until this is resolved.\n\nTo avoid further restriction, please confirm your identity through the link below within 5 days.\n\n[[Confirm Identity]]\n\nX Trust & Safety",
+    "body": "Hello,\n\nYour account has been [[flagged during a routine policy review]]. Some features may be limited until this is resolved.\n\nTo [[avoid further restriction]], please confirm your identity through the link below within 5 days.\n\n[[Confirm Identity]]\n\nX Trust & Safety",
     "phishing": true,
     "flags": [
       "Domain is x-policy-review.com, a separate site unaffiliated with x.com.",
@@ -74,7 +74,7 @@
     "from": "Venmo",
     "addr": "payments@venmo-transfer-notice.com",
     "subject": "You've received $250.00 — claim your funds",
-    "body": "Hi,\n\nYou have a pending payment of $250.00 waiting to be claimed. To transfer these funds to your bank account, please confirm your account details.\n\n[[Claim Funds]]\n\nUnclaimed payments are returned to the sender after 7 days.\n\nVenmo",
+    "body": "Hi,\n\nYou have a [[pending payment of $250.00]] waiting to be claimed. To transfer these funds to your bank account, please [[confirm your account details]].\n\n[[Claim Funds]]\n\nUnclaimed payments are returned to the sender after [[7 days]].\n\nVenmo",
     "phishing": true,
     "flags": [
       "Domain is venmo-transfer-notice.com, not venmo.com.",
@@ -91,7 +91,7 @@
     "from": "Security Team",
     "addr": "alerts@yourbank-loginwatch.com",
     "subject": "New sign-in to your account from an unrecognized device",
-    "body": "Hi,\n\nWe noticed a sign-in to your online banking from a new device. If this was you, no action is needed.\n\nIf you don't recognize this activity, please secure your account immediately.\n\n[[Secure My Account]]\n\nAccount Security Team",
+    "body": "Hi,\n\nWe noticed a sign-in to your online banking from a [[new device]]. If this was you, no action is needed.\n\nIf you don't recognize this activity, please secure your account immediately.\n\n[[Secure My Account]]\n\nAccount Security Team",
     "phishing": true,
     "flags": [
       "Domain is yourbank-loginwatch.com, an unaffiliated third-party domain, not your bank's actual site.",
@@ -108,7 +108,7 @@
     "from": "Microsoft 365",
     "addr": "onedrive-notify@office365-share-doc.com",
     "subject": "A document has been shared with you: \"Q3 Budget Review.xlsx\"",
-    "body": "Hi,\n\nYour colleague has shared a document with you via OneDrive.\n\nDocument: Q3 Budget Review.xlsx\n\n[[View Document]]\n\nThis link will expire in 7 days.\n\nMicrosoft 365",
+    "body": "Hi,\n\nYour colleague has shared a document with you via OneDrive.\n\nDocument: [[Q3 Budget Review.xlsx]]\n\n[[View Document]]\n\nThis link will [[expire in 7 days]].\n\nMicrosoft 365",
     "phishing": true,
     "flags": [
       "Domain is office365-share-doc.com — real Microsoft share links come from microsoft.com or sharepoint.com domains.",
@@ -179,7 +179,7 @@
     "from": "Talent Acquisition",
     "addr": "careers@globalhire-recruiting.net",
     "subject": "Interview invitation — Senior Analyst position",
-    "body": "Hi,\n\nThank you for your interest in the Senior Analyst role. Before we schedule your interview, please complete our onboarding pre-check by providing your Social Security number and a voided check for direct deposit setup.\n\n[[Complete Pre-Check]]\n\nWe look forward to speaking with you.\n\nTalent Acquisition Team",
+    "body": "Hi,\n\nThank you for your interest in the Senior Analyst role. Before we schedule your interview, please complete our onboarding pre-check by providing your [[Social Security number and a voided check for direct deposit setup]].\n\n[[Complete Pre-Check]]\n\nWe look forward to speaking with you.\n\nTalent Acquisition Team",
     "phishing": true,
     "flags": [
       "Requesting an SSN and banking details before an interview has even happened is not standard hiring practice anywhere.",
@@ -250,7 +250,7 @@
     "from": "Payroll Services",
     "addr": "payroll@yourcompany-hr-portal.com",
     "subject": "Action needed: update your direct deposit information",
-    "body": "Hi,\n\nAs part of our new payroll system rollout, all employees must re-confirm their direct deposit information to avoid a delay in next month's paycheck.\n\n[[Update My Direct Deposit]]\n\nPlease complete this by Friday to ensure uninterrupted payments.\n\nPayroll Services",
+    "body": "Hi,\n\nAs part of our new payroll system rollout, all employees must re-confirm their direct deposit information to avoid a delay in next month's paycheck.\n\nUpdate My Direct Deposit\n\nPlease complete this by Friday to ensure uninterrupted payments.\n\nPayroll Services",
     "phishing": true,
     "flags": [
       "Domain is yourcompany-hr-portal.com — an external domain, not the real company's own domain.",

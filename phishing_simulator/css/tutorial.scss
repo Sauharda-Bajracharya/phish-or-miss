@@ -315,13 +315,6 @@
     font-size: 13px;
     line-height: 1.4;
     color: #334155;
-
-    .flagged {
-      background: rgba(240, 68, 62, 0.15);
-      border-bottom: 2px solid var(--red);
-      padding: 0 2px;
-      font-weight: 600;
-    }
   }
 }
 
@@ -375,12 +368,6 @@
       font-size: 13px;
       color: #111b21;
       line-height: 1.4;
-
-      .flagged {
-        background: rgba(56, 127, 207, 0.15);
-        border-bottom: 2px solid var(--blue);
-        font-weight: 600;
-      }
     }
 
     .wa-bubble-time {
